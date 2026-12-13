@@ -1,0 +1,25 @@
+/* The Cartographer's Descent — page shell and parchment frame. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0; height: 100%; overflow: hidden;
+  background: #17100a radial-gradient(1200px 700px at 50% 38%, #2b1d10 0%, #17100a 70%);
+  font-family: Georgia, 'Times New Roman', serif;
+  color: #e8d9b0;
+}
+#wrap {
+  height: 100%;
+  display: flex; align-items: center; justify-content: center;
+}
+#game {
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: min(100vh, calc(100vw * 9 / 16));
+  display: block;
+  background: #241a12;
+  cursor: pointer;
+}
+#hint {
+  position: fixed; left: 50%; bottom: 8px; transform: translateX(-50%);
+  font-size: 13px; letter-spacing: .04em; color: #d8c491; text-align: center;
+  background: rgba(23,16,10,.72); border: 1px solid rgba(107,79,38,.7);
+  border-radius: 999px; padding: 3px 14px; pointer-events: none; white-space: nowrap;
+}
